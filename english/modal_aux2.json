@@ -1,161 +1,374 @@
+
 [
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "What was the name of the show mentioned in the reading?",
     "options": [
-      { "sentence": "He could plays the guitar when he was a child.", "correct": "false" },
-      { "sentence": "He could play the guitar when he was a child.", "correct": "true" },
-      { "sentence": "He could to play the guitar when he was a child.", "correct": "false" },
-      { "sentence": "He could playing the guitar when he was a child.", "correct": "false" },
-      { "sentence": "He could plays the guitar well when he was a child.", "correct": "false" }
+      {
+        "sentence": "Middle School Online.",
+        "correct": "false"
+      },
+      {
+        "sentence": "Middle School Unplugged.",
+        "correct": "true"
+      },
+      {
+        "sentence": "The Digital World.",
+        "correct": "false"
+      },
+      {
+        "sentence": "One Day Without School.",
+        "correct": "false"
+      },
+      {
+        "sentence": "Smartphone Challenge.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "After 'could', we use the base form of the verb ('play'). The sentence describes ability in the past.",
-        "chinese": "'Could' 后面要用动词原形 ('play')，句子表示过去的能力。"
+        "english": "The reading mentions a show called Middle School Unplugged.",
+        "chinese": "文章提到了一个名为 Middle School Unplugged 的节目。"
       }
     ]
   },
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "What did the kids do on the show Middle School Unplugged?",
     "options": [
-      { "sentence": "You shouldn't to eat too much sugar if you want to stay healthy.", "correct": "false" },
-      { "sentence": "You shouldn't eat too much sugar if you want to stay healthy.", "correct": "true" },
-      { "sentence": "You should not eats too much sugar if you want to stay healthy.", "correct": "false" },
-      { "sentence": "You shouldn't eating too much sugar if you want to stay healthy.", "correct": "false" },
-      { "sentence": "You should eats too much sugar if you want to stay healthy.", "correct": "false" }
+      {
+        "sentence": "They stopped watching television.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They stopped playing sports.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They turned off their cell phones and smartphones.",
+        "correct": "true"
+      },
+      {
+        "sentence": "They stopped going to school.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They gave away their computers.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "After 'should' or 'shouldn't', use the base form of the verb ('eat').",
-        "chinese": "'Should' 或 'shouldn't' 后面要接动词原形 ('eat')。"
+        "english": "The kids turned off their cell phones and smartphones for one week.",
+        "chinese": "孩子们关闭了手机和智能手机，持续了一个星期。"
       }
     ]
   },
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "How long did the kids turn off their phones on the show?",
     "options": [
-      { "sentence": "I might to visit my grandparents next weekend if I have time.", "correct": "false" },
-      { "sentence": "I might visit my grandparents next weekend if I have time.", "correct": "true" },
-      { "sentence": "I might visiting my grandparents next weekend if I have time.", "correct": "false" },
-      { "sentence": "I might visits my grandparents next weekend if I have time.", "correct": "false" },
-      { "sentence": "I might visited my grandparents next weekend if I have time.", "correct": "false" }
+      {
+        "sentence": "For one day.",
+        "correct": "false"
+      },
+      {
+        "sentence": "For two days.",
+        "correct": "false"
+      },
+      {
+        "sentence": "For one week.",
+        "correct": "true"
+      },
+      {
+        "sentence": "For one month.",
+        "correct": "false"
+      },
+      {
+        "sentence": "For one year.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "Modal verbs like 'might' are followed by the base verb ('visit'), not 'to' or an '-ing' form.",
-        "chinese": "情态动词如 'might' 后面要接动词原形 ('visit')，不能加 'to' 或 '-ing'。"
+        "english": "According to the reading, the kids turned off their phones for one week.",
+        "chinese": "根据文章，孩子们关闭手机持续了一个星期。"
       }
     ]
   },
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "What happened soon after the show?",
     "options": [
-      { "sentence": "She can't to come to the meeting because she has another appointment.", "correct": "false" },
-      { "sentence": "She can't come to the meeting because she has another appointment.", "correct": "true" },
-      { "sentence": "She cannot comes to the meeting because she has another appointment.", "correct": "false" },
-      { "sentence": "She can't coming to the meeting because she has another appointment.", "correct": "false" },
-      { "sentence": "She can comes to the meeting because she has another appointment.", "correct": "false" }
+      {
+        "sentence": "More people turned off their phones for one day.",
+        "correct": "true"
+      },
+      {
+        "sentence": "More people bought new smartphones.",
+        "correct": "false"
+      },
+      {
+        "sentence": "More people stopped going outside.",
+        "correct": "false"
+      },
+      {
+        "sentence": "More people watched the show every day.",
+        "correct": "false"
+      },
+      {
+        "sentence": "More people started using computers.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "After 'can' or 'can't', use the base verb ('come'). This expresses inability.",
-        "chinese": "'Can' 或 'can't' 后面接动词原形 ('come')，表示能力或无能为力。"
+        "english": "Soon after the show, a lot more people turned off their phones for one day.",
+        "chinese": "节目播出后不久，更多的人关闭手机一天。"
       }
     ]
   },
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "What is the National Day of Unplugging?",
     "options": [
-      { "sentence": "We should have left earlier if we wanted to catch the train.", "correct": "true" },
-      { "sentence": "We should has left earlier if we wanted to catch the train.", "correct": "false" },
-      { "sentence": "We should had left earlier if we wanted to catch the train.", "correct": "false" },
-      { "sentence": "We should have leaves earlier if we wanted to catch the train.", "correct": "false" },
-      { "sentence": "We should leaving earlier if we wanted to catch the train.", "correct": "false" }
+      {
+        "sentence": "A day to buy new electronic devices.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A day to use smartphones all day.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A day when people unplug and take a break from electronic devices.",
+        "correct": "true"
+      },
+      {
+        "sentence": "A day to watch television.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A day to play video games.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "'Should have + past participle' expresses a past regret or advice that came too late.",
-        "chinese": "'Should have + 过去分词' 表示对过去的遗憾或迟到的建议。"
+        "english": "The National Day of Unplugging encourages people to take a break from electronic devices.",
+        "chinese": "全国断网日鼓励人们暂时远离电子设备。"
       }
     ]
   },
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "What does the word 'unplug' mean?",
     "options": [
-      { "sentence": "He would help you if he knew about your problem.", "correct": "true" },
-      { "sentence": "He would helps you if he knew about your problem.", "correct": "false" },
-      { "sentence": "He would to help you if he knew about your problem.", "correct": "false" },
-      { "sentence": "He would helping you if he knew about your problem.", "correct": "false" },
-      { "sentence": "He would helped you if he knew about your problem.", "correct": "false" }
+      {
+        "sentence": "To turn on an electronic device.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To disconnect a plug or stop using an electronic device.",
+        "correct": "true"
+      },
+      {
+        "sentence": "To buy a new electronic device.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To repair a broken phone.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To charge a smartphone.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "In conditional sentences, 'would' is followed by the base verb ('help').",
-        "chinese": "在条件句中，'would' 后面接动词原形 ('help')。"
+        "english": "Unplug means to disconnect a plug or stop using an electronic device.",
+        "chinese": "Unplug 意思是拔掉插头，或停止使用电子设备。"
       }
     ]
   },
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "What does the word 'reboot' mean?",
     "options": [
-      { "sentence": "You couldn't find a better restaurant in this city.", "correct": "true" },
-      { "sentence": "You couldn't finds a better restaurant in this city.", "correct": "false" },
-      { "sentence": "You couldn't to find a better restaurant in this city.", "correct": "false" },
-      { "sentence": "You couldn't finding a better restaurant in this city.", "correct": "false" },
-      { "sentence": "You could finds a better restaurant in this city.", "correct": "false" }
+      {
+        "sentence": "To turn a device off forever.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To clean an electronic device.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To start a device again or begin something anew.",
+        "correct": "true"
+      },
+      {
+        "sentence": "To disconnect a device from the internet.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To stop doing something forever.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "'Couldn't' means 'it’s not possible to'; it’s followed by the base verb ('find').",
-        "chinese": "'Couldn't' 表示“不可能”，后面接动词原形 ('find')。"
+        "english": "Reboot means to start a device again or to begin something anew.",
+        "chinese": "Reboot 意思是重新启动设备，或重新开始某件事情。"
       }
     ]
   },
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "What does the word 'balance' mean in the reading?",
     "options": [
-      { "sentence": "They may arrives late because of the heavy traffic.", "correct": "false" },
-      { "sentence": "They may arrive late because of the heavy traffic.", "correct": "true" },
-      { "sentence": "They may to arrive late because of the heavy traffic.", "correct": "false" },
-      { "sentence": "They may arriving late because of the heavy traffic.", "correct": "false" },
-      { "sentence": "They may arrived late because of the heavy traffic.", "correct": "false" }
+      {
+        "sentence": "Using electronic devices all the time.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A steady state between two parts, such as time for people and devices.",
+        "correct": "true"
+      },
+      {
+        "sentence": "Never using electronic devices.",
+        "correct": "false"
+      },
+      {
+        "sentence": "Playing games for many hours.",
+        "correct": "false"
+      },
+      {
+        "sentence": "Buying different electronic devices.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "After 'may', use the base form of the verb ('arrive'). It expresses possibility.",
-        "chinese": "'May' 后面接动词原形 ('arrive')，表示可能性。"
+        "english": "Balance means a steady state between two parts, such as finding a good balance between people and devices.",
+        "chinese": "Balance 意思是两者之间的平衡，例如在人们的生活和电子设备使用之间找到适当的平衡。"
       }
     ]
   },
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "What does the word 'pause' mean?",
     "options": [
-      { "sentence": "If I were you, I would take that job opportunity.", "correct": "true" },
-      { "sentence": "If I was you, I would takes that job opportunity.", "correct": "false" },
-      { "sentence": "If I were you, I would to take that job opportunity.", "correct": "false" },
-      { "sentence": "If I were you, I would taking that job opportunity.", "correct": "false" },
-      { "sentence": "If I were you, I would took that job opportunity.", "correct": "false" }
+      {
+        "sentence": "To continue doing something quickly.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To start something new.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To stop for a short time before continuing.",
+        "correct": "true"
+      },
+      {
+        "sentence": "To finish something forever.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To turn on a device.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "In unreal conditional sentences, use 'If I were you' and 'would + base verb'.",
-        "chinese": "虚拟条件句中要用 'If I were you' 和 'would + 动词原形'。"
+        "english": "Pause means to stop for a short time before continuing.",
+        "chinese": "Pause 意思是暂时停止一小段时间，然后继续。"
       }
     ]
   },
   {
-    "question": "Which sentence is grammatically correct?",
+    "question": "Why did Reboot start Unplugging Day?",
     "options": [
-      { "sentence": "She might have forgotten about the meeting because she was busy.", "correct": "true" },
-      { "sentence": "She might has forgotten about the meeting because she was busy.", "correct": "false" },
-      { "sentence": "She might had forgotten about the meeting because she was busy.", "correct": "false" },
-      { "sentence": "She might have forget about the meeting because she was busy.", "correct": "false" },
-      { "sentence": "She might have forgetting about the meeting because she was busy.", "correct": "false" }
+      {
+        "sentence": "To encourage people to buy more electronic devices.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To help people talk to friends and family, see the world, and bring balance back to life.",
+        "correct": "true"
+      },
+      {
+        "sentence": "To encourage children to spend more time playing video games.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To teach people how to repair smartphones.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To help people use their phones for longer.",
+        "correct": "false"
+      }
     ],
     "explanation": [
       {
-        "english": "'Might have + past participle' expresses a possibility about the past.",
-        "chinese": "'Might have + 过去分词' 表示对过去的可能推测。"
+        "english": "Reboot started Unplugging Day to help people connect with friends and family, enjoy the world around them, and bring balance back to life.",
+        "chinese": "Reboot 发起了断网日，目的是帮助人们与朋友和家人交流、感受身边的世界，并重新找回生活的平衡。"
+      }
+    ]
+  },
+  {
+    "question": "When was the first Unplugging Day, according to the mind map?",
+    "options": [
+      {
+        "sentence": "March 2008.",
+        "correct": "false"
+      },
+      {
+        "sentence": "March 2009.",
+        "correct": "false"
+      },
+      {
+        "sentence": "March 2010.",
+        "correct": "true"
+      },
+      {
+        "sentence": "March 2015.",
+        "correct": "false"
+      },
+      {
+        "sentence": "March 2020.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "The mind map says the first Unplugging Day took place in March 2010. Many families joined and sat down to talk over dinner.",
+        "chinese": "思维导图指出，第一次断网日是在2010年3月举行的。许多家庭参与了活动，并坐下来一起吃晚餐、聊天。"
+      }
+    ]
+  },
+  {
+    "question": "What else did people do on Unplugging Day?",
+    "options": [
+      {
+        "sentence": "They spent the whole day watching television.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They bought new smartphones and computers.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They found local groups that needed help and chose where, when, and how to help without using phones.",
+        "correct": "true"
+      },
+      {
+        "sentence": "They stayed home and played online games.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They used social media to communicate with everyone.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "People also looked for local groups that needed help and decided where, when, and how to help without using phones.",
+        "chinese": "人们还寻找需要帮助的当地团体，并决定在什么地点、什么时候以及如何在不使用手机的情况下提供帮助。"
       }
     ]
   }
