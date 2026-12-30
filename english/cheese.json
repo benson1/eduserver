@@ -1,125 +1,374 @@
+
 [
   {
-    "question": "Which of the following is a characteristic of pecorino cheese?",
+    "question": "What was the name of the show mentioned in the reading?",
     "options": [
       {
-        "sentence": "It is made from sheep's milk.",
+        "sentence": "Middle School Online.",
+        "correct": "false"
+      },
+      {
+        "sentence": "Middle School Unplugged.",
         "correct": "true"
       },
       {
-        "sentence": "It is a type of blue cheese.",
+        "sentence": "The Digital World.",
         "correct": "false"
       },
       {
-        "sentence": "It is typically aged for less than 3 months.",
+        "sentence": "One Day Without School.",
         "correct": "false"
       },
       {
-        "sentence": "It is usually produced in France.",
-        "correct": "false"
-      },
-      {
-        "sentence": "It has a very mild flavor.",
+        "sentence": "Smartphone Challenge.",
         "correct": "false"
       }
     ],
     "explanation": [
       {
-        "english": "Pecorino is a type of Italian cheese made from sheep's milk, often aged and having a sharp flavor.",
-        "chinese": "Pecorino是一种意大利奶酪，由羊奶制成，通常经过陈化，具有浓烈的风味。"
+        "english": "The reading mentions a show called Middle School Unplugged.",
+        "chinese": "文章提到了一个名为 Middle School Unplugged 的节目。"
       }
     ]
   },
   {
-    "question": "Which sentence about cheddar cheese is correct?",
+    "question": "What did the kids do on the show Middle School Unplugged?",
     "options": [
       {
-        "sentence": "It originated in Somerset, England.",
+        "sentence": "They stopped watching television.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They stopped playing sports.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They turned off their cell phones and smartphones.",
         "correct": "true"
       },
       {
-        "sentence": "It is a type of blue cheese.",
+        "sentence": "They stopped going to school.",
         "correct": "false"
       },
       {
-        "sentence": "It is always aged for more than 10 years.",
-        "correct": "false"
-      },
-      {
-        "sentence": "It is made from goat's milk.",
-        "correct": "false"
-      },
-      {
-        "sentence": "It is typically white in color.",
+        "sentence": "They gave away their computers.",
         "correct": "false"
       }
     ],
     "explanation": [
       {
-        "english": "Cheddar is a popular type of cheese that originated in Somerset, England, and is known for its versatility and range of flavors.",
-        "chinese": "切达奶酪是一种流行的奶酪，最初起源于英格兰的萨默塞特郡，以其多用途和丰富的风味而闻名。"
+        "english": "The kids turned off their cell phones and smartphones for one week.",
+        "chinese": "孩子们关闭了手机和智能手机，持续了一个星期。"
       }
     ]
   },
   {
-    "question": "Which of the following describes stilton cheese?",
+    "question": "How long did the kids turn off their phones on the show?",
     "options": [
       {
-        "sentence": "It is a type of English blue cheese.",
+        "sentence": "For one day.",
+        "correct": "false"
+      },
+      {
+        "sentence": "For two days.",
+        "correct": "false"
+      },
+      {
+        "sentence": "For one week.",
         "correct": "true"
       },
       {
-        "sentence": "It is typically used as a grating cheese.",
+        "sentence": "For one month.",
         "correct": "false"
       },
       {
-        "sentence": "It is made from goat's milk.",
-        "correct": "false"
-      },
-      {
-        "sentence": "It has a very mild flavor.",
-        "correct": "false"
-      },
-      {
-        "sentence": "It is produced in large quantities in France.",
+        "sentence": "For one year.",
         "correct": "false"
       }
     ],
     "explanation": [
       {
-        "english": "Stilton is a rich English blue cheese known for its distinctive veining and strong flavor.",
-        "chinese": "斯蒂尔顿奶酪是一种丰富的英式蓝纹奶酪，以其独特的纹理和浓烈的风味而闻名。"
+        "english": "According to the reading, the kids turned off their phones for one week.",
+        "chinese": "根据文章，孩子们关闭手机持续了一个星期。"
       }
     ]
   },
   {
-    "question": "Which sentence is correct about feta cheese?",
+    "question": "What happened soon after the show?",
     "options": [
       {
-        "sentence": "It is typically made from sheep's milk or a combination of sheep and goat's milk.",
+        "sentence": "More people turned off their phones for one day.",
         "correct": "true"
       },
       {
-        "sentence": "It is a type of hard cheese.",
+        "sentence": "More people bought new smartphones.",
         "correct": "false"
       },
       {
-        "sentence": "It is usually sweet in flavor.",
+        "sentence": "More people stopped going outside.",
         "correct": "false"
       },
       {
-        "sentence": "It is not commonly used in Greek cuisine.",
+        "sentence": "More people watched the show every day.",
         "correct": "false"
       },
       {
-        "sentence": "It is aged for a minimum of 5 years.",
+        "sentence": "More people started using computers.",
         "correct": "false"
       }
     ],
     "explanation": [
       {
-        "english": "Feta is a type of cheese that is typically made from sheep's milk or a combination of sheep and goat's milk, known for its salty flavor and crumbly texture.",
-        "chinese": "菲达奶酪是一种通常由羊奶或羊奶和山羊奶混合制成的奶酪，以其咸味和松散的质地而闻名。"
+        "english": "Soon after the show, a lot more people turned off their phones for one day.",
+        "chinese": "节目播出后不久，更多的人关闭手机一天。"
+      }
+    ]
+  },
+  {
+    "question": "What is the National Day of Unplugging?",
+    "options": [
+      {
+        "sentence": "A day to buy new electronic devices.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A day to use smartphones all day.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A day when people unplug and take a break from electronic devices.",
+        "correct": "true"
+      },
+      {
+        "sentence": "A day to watch television.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A day to play video games.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "The National Day of Unplugging encourages people to take a break from electronic devices.",
+        "chinese": "全国断网日鼓励人们暂时远离电子设备。"
+      }
+    ]
+  },
+  {
+    "question": "What does the word 'unplug' mean?",
+    "options": [
+      {
+        "sentence": "To turn on an electronic device.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To disconnect a plug or stop using an electronic device.",
+        "correct": "true"
+      },
+      {
+        "sentence": "To buy a new electronic device.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To repair a broken phone.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To charge a smartphone.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "Unplug means to disconnect a plug or stop using an electronic device.",
+        "chinese": "Unplug 意思是拔掉插头，或停止使用电子设备。"
+      }
+    ]
+  },
+  {
+    "question": "What does the word 'reboot' mean?",
+    "options": [
+      {
+        "sentence": "To turn a device off forever.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To clean an electronic device.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To start a device again or begin something anew.",
+        "correct": "true"
+      },
+      {
+        "sentence": "To disconnect a device from the internet.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To stop doing something forever.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "Reboot means to start a device again or to begin something anew.",
+        "chinese": "Reboot 意思是重新启动设备，或重新开始某件事情。"
+      }
+    ]
+  },
+  {
+    "question": "What does the word 'balance' mean in the reading?",
+    "options": [
+      {
+        "sentence": "Using electronic devices all the time.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A steady state between two parts, such as time for people and devices.",
+        "correct": "true"
+      },
+      {
+        "sentence": "Never using electronic devices.",
+        "correct": "false"
+      },
+      {
+        "sentence": "Playing games for many hours.",
+        "correct": "false"
+      },
+      {
+        "sentence": "Buying different electronic devices.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "Balance means a steady state between two parts, such as finding a good balance between people and devices.",
+        "chinese": "Balance 意思是两者之间的平衡，例如在人们的生活和电子设备使用之间找到适当的平衡。"
+      }
+    ]
+  },
+  {
+    "question": "What does the word 'pause' mean?",
+    "options": [
+      {
+        "sentence": "To continue doing something quickly.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To start something new.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To stop for a short time before continuing.",
+        "correct": "true"
+      },
+      {
+        "sentence": "To finish something forever.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To turn on a device.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "Pause means to stop for a short time before continuing.",
+        "chinese": "Pause 意思是暂时停止一小段时间，然后继续。"
+      }
+    ]
+  },
+  {
+    "question": "Why did Reboot start Unplugging Day?",
+    "options": [
+      {
+        "sentence": "To encourage people to buy more electronic devices.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To help people talk to friends and family, see the world, and bring balance back to life.",
+        "correct": "true"
+      },
+      {
+        "sentence": "To encourage children to spend more time playing video games.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To teach people how to repair smartphones.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To help people use their phones for longer.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "Reboot started Unplugging Day to help people connect with friends and family, enjoy the world around them, and bring balance back to life.",
+        "chinese": "Reboot 发起了断网日，目的是帮助人们与朋友和家人交流、感受身边的世界，并重新找回生活的平衡。"
+      }
+    ]
+  },
+  {
+    "question": "When was the first Unplugging Day, according to the mind map?",
+    "options": [
+      {
+        "sentence": "March 2008.",
+        "correct": "false"
+      },
+      {
+        "sentence": "March 2009.",
+        "correct": "false"
+      },
+      {
+        "sentence": "March 2010.",
+        "correct": "true"
+      },
+      {
+        "sentence": "March 2015.",
+        "correct": "false"
+      },
+      {
+        "sentence": "March 2020.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "The mind map says the first Unplugging Day took place in March 2010. Many families joined and sat down to talk over dinner.",
+        "chinese": "思维导图指出，第一次断网日是在2010年3月举行的。许多家庭参与了活动，并坐下来一起吃晚餐、聊天。"
+      }
+    ]
+  },
+  {
+    "question": "What else did people do on Unplugging Day?",
+    "options": [
+      {
+        "sentence": "They spent the whole day watching television.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They bought new smartphones and computers.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They found local groups that needed help and chose where, when, and how to help without using phones.",
+        "correct": "true"
+      },
+      {
+        "sentence": "They stayed home and played online games.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They used social media to communicate with everyone.",
+        "correct": "false"
+      }
+    ],
+    "explanation": [
+      {
+        "english": "People also looked for local groups that needed help and decided where, when, and how to help without using phones.",
+        "chinese": "人们还寻找需要帮助的当地团体，并决定在什么地点、什么时候以及如何在不使用手机的情况下提供帮助。"
       }
     ]
   }
