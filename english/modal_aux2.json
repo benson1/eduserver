@@ -4,7 +4,7 @@
     "question": "What was the name of the show mentioned in the reading?",
     "options": [
       {
-        "sentence": "Middle School Online.",
+        "sentence": "The Digital World.",
         "correct": "false"
       },
       {
@@ -12,15 +12,15 @@
         "correct": "true"
       },
       {
-        "sentence": "The Digital World.",
+        "sentence": "Middle School Online.",
+        "correct": "false"
+      },
+      {
+        "sentence": "The Smartphone Challenge.",
         "correct": "false"
       },
       {
         "sentence": "One Day Without School.",
-        "correct": "false"
-      },
-      {
-        "sentence": "Smartphone Challenge.",
         "correct": "false"
       }
     ],
@@ -39,19 +39,19 @@
         "correct": "false"
       },
       {
-        "sentence": "They stopped playing sports.",
+        "sentence": "They stopped playing video games.",
         "correct": "false"
       },
       {
-        "sentence": "They turned off their cell phones and smartphones.",
+        "sentence": "They stopped using computers.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They turned off their phones.",
         "correct": "true"
       },
       {
         "sentence": "They stopped going to school.",
-        "correct": "false"
-      },
-      {
-        "sentence": "They gave away their computers.",
         "correct": "false"
       }
     ],
@@ -66,24 +66,24 @@
     "question": "How long did the kids turn off their phones on the show?",
     "options": [
       {
-        "sentence": "For one day.",
+        "sentence": "For one whole month.",
         "correct": "false"
       },
       {
-        "sentence": "For two days.",
+        "sentence": "For two full weeks.",
         "correct": "false"
       },
       {
-        "sentence": "For one week.",
+        "sentence": "For one entire year.",
+        "correct": "false"
+      },
+      {
+        "sentence": "For three whole days.",
+        "correct": "false"
+      },
+      {
+        "sentence": "For one whole week.",
         "correct": "true"
-      },
-      {
-        "sentence": "For one month.",
-        "correct": "false"
-      },
-      {
-        "sentence": "For one year.",
-        "correct": "false"
       }
     ],
     "explanation": [
@@ -101,19 +101,19 @@
         "correct": "true"
       },
       {
-        "sentence": "More people bought new smartphones.",
+        "sentence": "More people started buying new phones.",
         "correct": "false"
       },
       {
-        "sentence": "More people stopped going outside.",
+        "sentence": "More people began watching television.",
         "correct": "false"
       },
       {
-        "sentence": "More people watched the show every day.",
+        "sentence": "More people stopped visiting their friends.",
         "correct": "false"
       },
       {
-        "sentence": "More people started using computers.",
+        "sentence": "More people started playing online games.",
         "correct": "false"
       }
     ],
@@ -128,23 +128,23 @@
     "question": "What is the National Day of Unplugging?",
     "options": [
       {
+        "sentence": "A day to learn about new technology.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A day to spend more time online.",
+        "correct": "false"
+      },
+      {
+        "sentence": "A day to take a break from devices.",
+        "correct": "true"
+      },
+      {
         "sentence": "A day to buy new electronic devices.",
         "correct": "false"
       },
       {
-        "sentence": "A day to use smartphones all day.",
-        "correct": "false"
-      },
-      {
-        "sentence": "A day when people unplug and take a break from electronic devices.",
-        "correct": "true"
-      },
-      {
-        "sentence": "A day to watch television.",
-        "correct": "false"
-      },
-      {
-        "sentence": "A day to play video games.",
+        "sentence": "A day to play games on smartphones.",
         "correct": "false"
       }
     ],
@@ -159,24 +159,24 @@
     "question": "What does the word 'unplug' mean?",
     "options": [
       {
+        "sentence": "To charge an electronic device.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To repair an electronic device.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To buy an electronic device.",
+        "correct": "false"
+      },
+      {
         "sentence": "To turn on an electronic device.",
         "correct": "false"
       },
       {
-        "sentence": "To disconnect a plug or stop using an electronic device.",
+        "sentence": "To stop using an electronic device.",
         "correct": "true"
-      },
-      {
-        "sentence": "To buy a new electronic device.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To repair a broken phone.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To charge a smartphone.",
-        "correct": "false"
       }
     ],
     "explanation": [
@@ -190,15 +190,11 @@
     "question": "What does the word 'reboot' mean?",
     "options": [
       {
-        "sentence": "To turn a device off forever.",
+        "sentence": "To clean a device or screen.",
         "correct": "false"
       },
       {
-        "sentence": "To clean an electronic device.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To start a device again or begin something anew.",
+        "sentence": "To start something again or anew.",
         "correct": "true"
       },
       {
@@ -206,7 +202,11 @@
         "correct": "false"
       },
       {
-        "sentence": "To stop doing something forever.",
+        "sentence": "To stop using a device forever.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To replace an old electronic device.",
         "correct": "false"
       }
     ],
@@ -221,30 +221,30 @@
     "question": "What does the word 'balance' mean in the reading?",
     "options": [
       {
-        "sentence": "Using electronic devices all the time.",
+        "sentence": "Using electronic devices every day.",
         "correct": "false"
       },
       {
-        "sentence": "A steady state between two parts, such as time for people and devices.",
+        "sentence": "Spending all your time outdoors.",
+        "correct": "false"
+      },
+      {
+        "sentence": "Avoiding technology in everyday life.",
+        "correct": "false"
+      },
+      {
+        "sentence": "Finding a healthy mix of activities.",
         "correct": "true"
       },
       {
-        "sentence": "Never using electronic devices.",
-        "correct": "false"
-      },
-      {
-        "sentence": "Playing games for many hours.",
-        "correct": "false"
-      },
-      {
-        "sentence": "Buying different electronic devices.",
+        "sentence": "Using several electronic devices together.",
         "correct": "false"
       }
     ],
     "explanation": [
       {
-        "english": "Balance means a steady state between two parts, such as finding a good balance between people and devices.",
-        "chinese": "Balance 意思是两者之间的平衡，例如在人们的生活和电子设备使用之间找到适当的平衡。"
+        "english": "Balance means finding a steady state between different parts of life, including time with people and electronic devices.",
+        "chinese": "Balance 意思是在生活的不同方面之间找到平衡，包括与人相处的时间和使用电子设备的时间。"
       }
     ]
   },
@@ -252,23 +252,23 @@
     "question": "What does the word 'pause' mean?",
     "options": [
       {
-        "sentence": "To continue doing something quickly.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To start something new.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To stop for a short time before continuing.",
+        "sentence": "To stop for a short time.",
         "correct": "true"
       },
       {
-        "sentence": "To finish something forever.",
+        "sentence": "To finish something permanently.",
         "correct": "false"
       },
       {
-        "sentence": "To turn on a device.",
+        "sentence": "To begin doing something immediately.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To continue doing something without stopping.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To change something into something else.",
         "correct": "false"
       }
     ],
@@ -283,29 +283,29 @@
     "question": "Why did Reboot start Unplugging Day?",
     "options": [
       {
-        "sentence": "To encourage people to buy more electronic devices.",
+        "sentence": "To help people learn about new technology.",
         "correct": "false"
       },
       {
-        "sentence": "To help people talk to friends and family, see the world, and bring balance back to life.",
+        "sentence": "To help people spend more time online.",
+        "correct": "false"
+      },
+      {
+        "sentence": "To help people connect and find life balance.",
         "correct": "true"
       },
       {
-        "sentence": "To encourage children to spend more time playing video games.",
+        "sentence": "To help people buy better electronic devices.",
         "correct": "false"
       },
       {
-        "sentence": "To teach people how to repair smartphones.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To help people use their phones for longer.",
+        "sentence": "To help people communicate through social media.",
         "correct": "false"
       }
     ],
     "explanation": [
       {
-        "english": "Reboot started Unplugging Day to help people connect with friends and family, enjoy the world around them, and bring balance back to life.",
+        "english": "Reboot started Unplugging Day to help people talk to friends and family, see the world, and bring balance back to life.",
         "chinese": "Reboot 发起了断网日，目的是帮助人们与朋友和家人交流、感受身边的世界，并重新找回生活的平衡。"
       }
     ]
@@ -322,22 +322,22 @@
         "correct": "false"
       },
       {
-        "sentence": "March 2010.",
-        "correct": "true"
-      },
-      {
         "sentence": "March 2015.",
         "correct": "false"
       },
       {
         "sentence": "March 2020.",
         "correct": "false"
+      },
+      {
+        "sentence": "March 2010.",
+        "correct": "true"
       }
     ],
     "explanation": [
       {
-        "english": "The mind map says the first Unplugging Day took place in March 2010. Many families joined and sat down to talk over dinner.",
-        "chinese": "思维导图指出，第一次断网日是在2010年3月举行的。许多家庭参与了活动，并坐下来一起吃晚餐、聊天。"
+        "english": "The mind map says the first Unplugging Day took place in March 2010. Many families joined and talked together over dinner.",
+        "chinese": "思维导图指出，第一次断网日是在2010年3月举行的。许多家庭参与了活动，并在晚餐时一起聊天。"
       }
     ]
   },
@@ -345,29 +345,29 @@
     "question": "What else did people do on Unplugging Day?",
     "options": [
       {
-        "sentence": "They spent the whole day watching television.",
+        "sentence": "They watched television with their families.",
         "correct": "false"
       },
       {
-        "sentence": "They bought new smartphones and computers.",
+        "sentence": "They played games with their friends.",
         "correct": "false"
       },
       {
-        "sentence": "They found local groups that needed help and chose where, when, and how to help without using phones.",
+        "sentence": "They bought new phones for their families.",
+        "correct": "false"
+      },
+      {
+        "sentence": "They found local groups that needed help.",
         "correct": "true"
       },
       {
-        "sentence": "They stayed home and played online games.",
-        "correct": "false"
-      },
-      {
-        "sentence": "They used social media to communicate with everyone.",
+        "sentence": "They shared photos with friends online.",
         "correct": "false"
       }
     ],
     "explanation": [
       {
-        "english": "People also looked for local groups that needed help and decided where, when, and how to help without using phones.",
+        "english": "People also found local groups that needed help and chose where, when, and how to help without using phones.",
         "chinese": "人们还寻找需要帮助的当地团体，并决定在什么地点、什么时候以及如何在不使用手机的情况下提供帮助。"
       }
     ]
