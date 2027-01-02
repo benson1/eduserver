@@ -1,374 +1,193 @@
-
 [
   {
-    "question": "What was the name of the show mentioned in the reading?",
+    "question": "What does the word 'zenith' mean in the reading?",
     "options": [
-      {
-        "sentence": "The Digital World.",
-        "correct": "false"
-      },
-      {
-        "sentence": "Middle School Unplugged.",
-        "correct": "true"
-      },
-      {
-        "sentence": "Middle School Online.",
-        "correct": "false"
-      },
-      {
-        "sentence": "The Smartphone Challenge.",
-        "correct": "false"
-      },
-      {
-        "sentence": "One Day Without School.",
-        "correct": "false"
-      }
+      { "sentence": "The time when the sun is directly overhead.", "correct": "true" },
+      { "sentence": "The moment the sun sets in the west.", "correct": "false" },
+      { "sentence": "The point when the moon is highest in the sky.", "correct": "false" },
+      { "sentence": "The season when days are the shortest of the year.", "correct": "false" },
+      { "sentence": "The time when the sun rises in the east.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "The reading mentions a show called Middle School Unplugged.",
-        "chinese": "文章提到了一个名为 Middle School Unplugged 的节目。"
+        "english": "Zenith is the moment when the sun is vertically overhead, so there is no shadow. In the reading, the zenith light plunges straight down into the cenote.",
+        "chinese": "Zenith 指太阳位于头顶正上方、没有影子的时刻。文章中，正午的阳光直射进入天然井。"
       }
     ]
   },
   {
-    "question": "What did the kids do on the show Middle School Unplugged?",
+    "question": "What is a 'cenote'?",
     "options": [
-      {
-        "sentence": "They stopped watching television.",
-        "correct": "false"
-      },
-      {
-        "sentence": "They stopped playing video games.",
-        "correct": "false"
-      },
-      {
-        "sentence": "They stopped using computers.",
-        "correct": "false"
-      },
-      {
-        "sentence": "They turned off their phones.",
-        "correct": "true"
-      },
-      {
-        "sentence": "They stopped going to school.",
-        "correct": "false"
-      }
+      { "sentence": "A natural well formed in limestone rock.", "correct": "true" },
+      { "sentence": "A type of ancient Maya temple.", "correct": "false" },
+      { "sentence": "A cave used only for storing corn.", "correct": "false" },
+      { "sentence": "A mountain found in southern Mexico.", "correct": "false" },
+      { "sentence": "A kind of tool used by Maya farmers.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "The kids turned off their cell phones and smartphones for one week.",
-        "chinese": "孩子们关闭了手机和智能手机，持续了一个星期。"
+        "english": "A cenote is a natural well or sinkhole in limestone, especially in Mexico's Yucatán Peninsula. The reading describes the Holtún cenote near Chichén Itzá.",
+        "chinese": "Cenote 是石灰岩中形成的天然井或落水洞，尤其在墨西哥的尤卡坦半岛很常见。文章中描述的是奇琴伊察附近的 Holtún 天然井。"
       }
     ]
   },
   {
-    "question": "How long did the kids turn off their phones on the show?",
+    "question": "What are 'stalactites'?",
     "options": [
-      {
-        "sentence": "For one whole month.",
-        "correct": "false"
-      },
-      {
-        "sentence": "For two full weeks.",
-        "correct": "false"
-      },
-      {
-        "sentence": "For one entire year.",
-        "correct": "false"
-      },
-      {
-        "sentence": "For three whole days.",
-        "correct": "false"
-      },
-      {
-        "sentence": "For one whole week.",
-        "correct": "true"
-      }
+      { "sentence": "Rock shapes hanging from a cave ceiling.", "correct": "true" },
+      { "sentence": "Stones buried deep in the ocean floor.", "correct": "false" },
+      { "sentence": "Walls built by the ancient Maya people.", "correct": "false" },
+      { "sentence": "Trees that grow inside a limestone cave.", "correct": "false" },
+      { "sentence": "Layers of ice that form underground.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "According to the reading, the kids turned off their phones for one week.",
-        "chinese": "根据文章，孩子们关闭手机持续了一个星期。"
+        "english": "Stalactites are rock formations hanging from cave ceilings, slowly formed by dripping water. In the reading, sunlight dances on the stalactites inside the cenote.",
+        "chinese": "Stalactites（钟乳石）是从洞穴顶部垂下的岩石结构，由滴水缓慢形成。文章中，阳光在天然井里的钟乳石上闪烁。"
       }
     ]
   },
   {
-    "question": "What happened soon after the show?",
+    "question": "What is an 'archeoastronomer'?",
     "options": [
-      {
-        "sentence": "More people turned off their phones for one day.",
-        "correct": "true"
-      },
-      {
-        "sentence": "More people started buying new phones.",
-        "correct": "false"
-      },
-      {
-        "sentence": "More people began watching television.",
-        "correct": "false"
-      },
-      {
-        "sentence": "More people stopped visiting their friends.",
-        "correct": "false"
-      },
-      {
-        "sentence": "More people started playing online games.",
-        "correct": "false"
-      }
+      { "sentence": "Someone who studies what ancient people knew about the stars.", "correct": "true" },
+      { "sentence": "Someone who studies rocks and the history of the earth.", "correct": "false" },
+      { "sentence": "Someone who studies ancient Maya art and pottery.", "correct": "false" },
+      { "sentence": "Someone who studies the gods of ancient cultures.", "correct": "false" },
+      { "sentence": "Someone who studies how caves are formed over time.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "Soon after the show, a lot more people turned off their phones for one day.",
-        "chinese": "节目播出后不久，更多的人关闭手机一天。"
+        "english": "An archeoastronomer studies archeological artifacts to find out what ancient people believed and understood about astronomy. Montero, one of the explorers, is an archeoastronomer.",
+        "chinese": "Archeoastronomer（考古天文学家）通过研究考古遗迹，来了解古人对天文学的认知。文章中的探险者之一 Montero 就是一位考古天文学家。"
       }
     ]
   },
   {
-    "question": "What is the National Day of Unplugging?",
+    "question": "What does the word 'sundial' mean?",
     "options": [
-      {
-        "sentence": "A day to learn about new technology.",
-        "correct": "false"
-      },
-      {
-        "sentence": "A day to spend more time online.",
-        "correct": "false"
-      },
-      {
-        "sentence": "A day to take a break from devices.",
-        "correct": "true"
-      },
-      {
-        "sentence": "A day to buy new electronic devices.",
-        "correct": "false"
-      },
-      {
-        "sentence": "A day to play games on smartphones.",
-        "correct": "false"
-      }
+      { "sentence": "A device that tells time using the sun's shadow.", "correct": "true" },
+      { "sentence": "A device that tells time through the moon's light.", "correct": "false" },
+      { "sentence": "A tool that predicts weather by the clouds.", "correct": "false" },
+      { "sentence": "A machine that measures water in a well.", "correct": "false" },
+      { "sentence": "A calendar used only by the ancient Maya people.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "The National Day of Unplugging encourages people to take a break from electronic devices.",
-        "chinese": "全国断网日鼓励人们暂时远离电子设备。"
+        "english": "A sundial is a device used for telling the time when the sun is shining. The shadow of an object points to a particular number. The explorers suspect the cenote acted as a sacred sundial.",
+        "chinese": "Sundial（日晷）是一种在阳光充足时通过物体的影子来显示时间的装置。探险者怀疑这个天然井曾充当过神圣的日晷。"
       }
     ]
   },
   {
-    "question": "What does the word 'unplug' mean?",
+    "question": "What does the word 'penetrate' mean?",
     "options": [
-      {
-        "sentence": "To charge an electronic device.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To repair an electronic device.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To buy an electronic device.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To turn on an electronic device.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To stop using an electronic device.",
-        "correct": "true"
-      }
+      { "sentence": "To pass through or into something.", "correct": "true" },
+      { "sentence": "To break down or destroy completely.", "correct": "false" },
+      { "sentence": "To move slowly on the surface of water.", "correct": "false" },
+      { "sentence": "To stop moving and stay in place.", "correct": "false" },
+      { "sentence": "To grow slowly on top of a rock.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "Unplug means to disconnect a plug or stop using an electronic device.",
-        "chinese": "Unplug 意思是拔掉插头，或停止使用电子设备。"
+        "english": "To penetrate means to pass through or into something. The reading says tree roots penetrate the rock inside the cenote.",
+        "chinese": "Penetrate 意思是穿透或进入某物。文章中说到，树根穿透了天然井里的岩石。"
       }
     ]
   },
   {
-    "question": "What does the word 'reboot' mean?",
+    "question": "What does the word 'porous' mean?",
     "options": [
-      {
-        "sentence": "To clean a device or screen.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To start something again or anew.",
-        "correct": "true"
-      },
-      {
-        "sentence": "To disconnect a device from the internet.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To stop using a device forever.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To replace an old electronic device.",
-        "correct": "false"
-      }
+      { "sentence": "Having tiny holes that let water pass through.", "correct": "true" },
+      { "sentence": "Having a very hard and smooth surface.", "correct": "false" },
+      { "sentence": "Having a color that looks like the rain.", "correct": "false" },
+      { "sentence": "Having a shape that holds water inside.", "correct": "false" },
+      { "sentence": "Having a soft texture like dry sand.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "Reboot means to start a device again or to begin something anew.",
-        "chinese": "Reboot 意思是重新启动设备，或重新开始某件事情。"
+        "english": "Porous describes a material with many small holes that let water or air pass through. In the reading, rain sinks through the porous limestone down to groundwater levels.",
+        "chinese": "Porous（多孔的）形容材料上有许多小孔，能让水或空气通过。文章中，雨水渗过多孔的石灰岩，一直流到地下水层。"
       }
     ]
   },
   {
-    "question": "What does the word 'balance' mean in the reading?",
+    "question": "What does the word 'demise' mean?",
     "options": [
-      {
-        "sentence": "Using electronic devices every day.",
-        "correct": "false"
-      },
-      {
-        "sentence": "Spending all your time outdoors.",
-        "correct": "false"
-      },
-      {
-        "sentence": "Avoiding technology in everyday life.",
-        "correct": "false"
-      },
-      {
-        "sentence": "Finding a healthy mix of activities.",
-        "correct": "true"
-      },
-      {
-        "sentence": "Using several electronic devices together.",
-        "correct": "false"
-      }
+      { "sentence": "The end or fall of something.", "correct": "true" },
+      { "sentence": "The start of a brand new idea.", "correct": "false" },
+      { "sentence": "The middle part of a long story.", "correct": "false" },
+      { "sentence": "The return of something from the past.", "correct": "false" },
+      { "sentence": "The strongest point of a culture.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "Balance means finding a steady state between different parts of life, including time with people and electronic devices.",
-        "chinese": "Balance 意思是在生活的不同方面之间找到平衡，包括与人相处的时间和使用电子设备的时间。"
+        "english": "Demise means the end, death, or fall of something. The article wonders whether Chaak's absence could cause the demise of the ancient Maya civilization itself.",
+        "chinese": "Demise 意思是某事物的终结、消亡或衰落。文章探讨了 Chaak（雨神）的缺席是否可能导致古玛雅文明本身的衰落。"
       }
     ]
   },
   {
-    "question": "What does the word 'pause' mean?",
+    "question": "What is a 'milpa'?",
     "options": [
-      {
-        "sentence": "To stop for a short time.",
-        "correct": "true"
-      },
-      {
-        "sentence": "To finish something permanently.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To begin doing something immediately.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To continue doing something without stopping.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To change something into something else.",
-        "correct": "false"
-      }
+      { "sentence": "A Maya system of growing corn, beans, and squash.", "correct": "true" },
+      { "sentence": "A Maya house built from dried limestone rock.", "correct": "false" },
+      { "sentence": "A Maya ceremony for the rain god Chaak.", "correct": "false" },
+      { "sentence": "A Maya tool used for cutting down trees.", "correct": "false" },
+      { "sentence": "A Maya well used for storing rainwater.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "Pause means to stop for a short time before continuing.",
-        "chinese": "Pause 意思是暂时停止一小段时间，然后继续。"
+        "english": "A milpa is a Maya crop-growing system that includes corn, beans, and squash — the basic source of protein for the Maya. Farmers keep small fields productive by burning a different area of trees each year.",
+        "chinese": "Milpa 是玛雅人的一种耕作体系，包括玉米、豆类和南瓜，是玛雅人基本的蛋白质来源。农民每年焚烧一片新的林地，让小块田地保持肥沃。"
       }
     ]
   },
   {
-    "question": "Why did Reboot start Unplugging Day?",
+    "question": "What is an 'hmem'?",
     "options": [
-      {
-        "sentence": "To help people learn about new technology.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To help people spend more time online.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To help people connect and find life balance.",
-        "correct": "true"
-      },
-      {
-        "sentence": "To help people buy better electronic devices.",
-        "correct": "false"
-      },
-      {
-        "sentence": "To help people communicate through social media.",
-        "correct": "false"
-      }
+      { "sentence": "A Maya holy man who guides ceremonies.", "correct": "true" },
+      { "sentence": "A Maya farmer who plants the corn.", "correct": "false" },
+      { "sentence": "A Maya god of rain and thunder.", "correct": "false" },
+      { "sentence": "A Maya king who ruled the city.", "correct": "false" },
+      { "sentence": "A Maya artist who carves stone walls.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "Reboot started Unplugging Day to help people talk to friends and family, see the world, and bring balance back to life.",
-        "chinese": "Reboot 发起了断网日，目的是帮助人们与朋友和家人交流、感受身边的世界，并重新找回生活的平衡。"
+        "english": "An hmem is a Maya holy man. In the reading, Hipólito Puuc Tamay, an hmem, guided the ceremony in Yaxuná to please the rain god.",
+        "chinese": "Hmem 是玛雅人的圣者（祭司）。文章中，Hipólito Puuc Tamay 作为 hmem 主持了 Yaxuná 村的求雨仪式。"
       }
     ]
   },
   {
-    "question": "When was the first Unplugging Day, according to the mind map?",
+    "question": "What is a 'gourd'?",
     "options": [
-      {
-        "sentence": "March 2008.",
-        "correct": "false"
-      },
-      {
-        "sentence": "March 2009.",
-        "correct": "false"
-      },
-      {
-        "sentence": "March 2015.",
-        "correct": "false"
-      },
-      {
-        "sentence": "March 2020.",
-        "correct": "false"
-      },
-      {
-        "sentence": "March 2010.",
-        "correct": "true"
-      }
+      { "sentence": "A container made from a dry fruit's skin.", "correct": "true" },
+      { "sentence": "A small cup made from animal bone.", "correct": "false" },
+      { "sentence": "A bag made from a tree's dry leaves.", "correct": "false" },
+      { "sentence": "A bowl made from wet clay soil.", "correct": "false" },
+      { "sentence": "A kind of tool used for cutting corn.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "The mind map says the first Unplugging Day took place in March 2010. Many families joined and talked together over dinner.",
-        "chinese": "思维导图指出，第一次断网日是在2010年3月举行的。许多家庭参与了活动，并在晚餐时一起聊天。"
+        "english": "A gourd is a container made from the hard, dry skin of a gourd fruit, often used for carrying water or for decoration. In the reading, the villager blows into the gourd in which Chaak stores the wind.",
+        "chinese": "Gourd（葫芦）是用葫芦果实坚硬干燥的外皮制成的容器，常用来盛水或作装饰。文章中，村民向 Chaak 储存风的葫芦中吹气。"
       }
     ]
   },
   {
-    "question": "What else did people do on Unplugging Day?",
+    "question": "What does the word 'grueling' mean?",
     "options": [
-      {
-        "sentence": "They watched television with their families.",
-        "correct": "false"
-      },
-      {
-        "sentence": "They played games with their friends.",
-        "correct": "false"
-      },
-      {
-        "sentence": "They bought new phones for their families.",
-        "correct": "false"
-      },
-      {
-        "sentence": "They found local groups that needed help.",
-        "correct": "true"
-      },
-      {
-        "sentence": "They shared photos with friends online.",
-        "correct": "false"
-      }
+      { "sentence": "Extremely tiring and difficult to do.", "correct": "true" },
+      { "sentence": "Very quick and easy to complete.", "correct": "false" },
+      { "sentence": "Sad and quiet in a pleasant way.", "correct": "false" },
+      { "sentence": "Cold and rainy in an unpleasant way.", "correct": "false" },
+      { "sentence": "Soft and gentle on the human skin.", "correct": "false" }
     ],
     "explanation": [
       {
-        "english": "People also found local groups that needed help and chose where, when, and how to help without using phones.",
-        "chinese": "人们还寻找需要帮助的当地团体，并决定在什么地点、什么时候以及如何在不使用手机的情况下提供帮助。"
+        "english": "Grueling means extremely tiring and demanding. The article describes Maya farmers working hard in the grueling Yucatán heat to pull the explorers out of the well.",
+        "chinese": "Grueling（艰苦的）意思是极其消耗体力、要求很高。文章描述玛雅农民在尤卡坦酷热的天气下，费力地把探险者从井里拉出来。"
       }
     ]
   }
